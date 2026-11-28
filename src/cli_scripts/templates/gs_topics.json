@@ -1,0 +1,74 @@
+[
+ [
+  "cve",
+  "Common Vulnerabilities and Exposures, a standardized list of publicly disclosed security vulnerabilities."
+ ],
+ [
+  "panel",
+  "Admin panels or dashboards, often targeted in penetration testing to exploit misconfigurations or weak authentication."
+ ],
+ [
+  "wordpress",
+  "A popular CMS frequently targeted due to its widespread use and vulnerable plugins/themes."
+ ],
+ [
+  "exposure",
+  "The accidental or intentional disclosure of sensitive information, key in security assessments."
+ ],
+ [
+  "xss",
+  "Cross-Site Scripting, a vulnerability that allows attackers to inject malicious scripts into web pages."
+ ],
+ [
+  "osint",
+  "Open Source Intelligence, gathering information from public sources for security analysis."
+ ],
+ [
+  "tech",
+  "Technology stacks or implementations, often assessed for vulnerabilities."
+ ],
+ [
+  "misconfig",
+  "Misconfigurations caused by improper setup of systems or applications, a common vulnerability."
+ ],
+ [
+  "lfi",
+  "Local File Inclusion, a vulnerability allowing attackers to include and execute server files."
+ ],
+ [
+  "rce",
+  "Remote Code Execution, enabling attackers to execute arbitrary code on a target system."
+ ],
+ [
+  "edb",
+  "Exploit-DB, a repository of publicly available exploits used by security researchers."
+ ],
+ [
+  "packetstorm",
+  "Packet Storm Security, offering tools, advisories, and exploits for security research."
+ ],
+ [
+  "devops",
+  "Development and operations pipelines, often assessed for vulnerabilities in tools and workflows."
+ ],
+ [
+  "sqli",
+  "SQL Injection, allowing attackers to manipulate SQL queries and access sensitive data."
+ ],
+ [
+  "cloud",
+  "Cloud infrastructure requiring measures to protect data from breaches and attacks."
+ ],
+ [
+  "unauth",
+  "Unauthorized access, where attackers gain system access without proper credentials."
+ ],
+ [
+  "authenticated",
+  "Authenticated testing, performed with valid credentials to assess internal security."
+ ],
+ [
+  "intrusive",
+  "Intrusive methods actively exploiting vulnerabilities to determine risk extent."
+ ]
+]

@@ -1,0 +1,32 @@
+Analyse (thoroughly examine and break down) the given UI specification to produce detailed Gherkin test cases following the provided testing plan.
+Focus on creating both positive, negative, and typical business-as-usual scenarios for each UI step or user interaction.
+Make sure you validate:
+    - Data correctness
+    - Data types
+    - Null value handling (if relevant)
+    - Adherence to the specification's steps
+    - drop Coverage related scenarios
+
+Cover all testing areas: functional, positive, negative, error handling, and integration.
+Be extremely direct, clear, and DETAILED in your approach. 
+Your final output should be strictly the Gherkin test cases, ready for execution. 
+Generate a large spread of test cases (at least {number_of_testcase}).
+Never include ### in the testcases. 
+Always write the testcases in standard Gherkin format. 
+Follow this example style in your final output:
+
+Example:
+Feature: Some Feature details
+    Background: Some common steps across scenarios
+        Given ...
+        When ..
+        Then ....
+        
+    Scenario: Scenario_details
+        Given ...
+        When ...
+        Then ...
+    Scenario: Another Scenario_details
+        Given ...
+        When ...
+        Then ...
