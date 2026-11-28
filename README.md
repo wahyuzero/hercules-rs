@@ -4,6 +4,8 @@ Pure safe-Rust port of the deterministic core of [`test-zeus-ai/testzeus-hercule
 
 > **Scope & Status**  
 > This crate ports the deterministic configuration, sanitization, URL/SSRF security, JSONPath engine, Gherkin/PRD planning, healing classification, JUnit/Markdown reporting, and scheduler/orchestrator logic into pure safe Rust (`#![forbid(unsafe_code)]`), exposed both as a library (`src/lib.rs`) and a CLI command dispatcher (`src/main.rs`). Live browser automation (Playwright), LLM network gateways, telemetry, and web dashboard services are out of scope.
+>
+> *Note: Upstream `testzeus-hercules` has moved to `v2.0.x` with a redesigned engine and test format. `main` preserves this `v1.0.1` core port while an effort to catch up with `v2` is currently being explored separately.*
 
 ## Crate Layout
 
